@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="match_parent" android:gravity="center">
+    <ImageView android:id="@+id/imageForLoaded" android:src="@drawable/profile_art" android:contentDescription="Иллюстрация профиля" android:scaleType="fitCenter" android:layout_gravity="center" android:layout_width="210dp" android:layout_height="210dp"/>
+</FrameLayout>

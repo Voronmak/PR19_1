@@ -1,0 +1,5 @@
+<set xmlns:android="http://schemas.android.com/apk/res/android">
+    <translate android:fromXDelta="-3%" android:toXDelta="3%" android:duration="70" />
+    <translate android:fromXDelta="3%" android:toXDelta="-3%" android:startOffset="70" android:duration="70" />
+    <translate android:fromXDelta="-3%" android:toXDelta="0%" android:startOffset="140" android:duration="70" />
+</set>

@@ -1,7 +1,17 @@
 <resources>
-    <string name="app_name">PR19</string>
-    <string name="save">Сохранить</string>
+    <string name="app_name">PR19_1</string>
+    <string name="loginHint">Логин</string>
+    <string name="passwordHint">Пароль</string>
     <string name="nameHint">Имя</string>
-    <string name="stateHint">Статус</string>
     <string name="ageHint">Возраст</string>
+    <string name="stateHint">Статус</string>
+    <string name="goSignIn">Войти</string>
+    <string name="goSignUp">Зарегистрироваться</string>
+    <string name="nullParametersMessage">Заполните все поля</string>
+    <string name="userExistMessage">Пользователь уже существует</string>
+    <string name="signInError">Неверный логин или пароль</string>
+    <string name="signInTab">Вход</string>
+    <string name="signUpTab">Регистрация</string>
+    <string name="welcome">Добро пожаловать</string>
+    <string name="save">Сохранить</string>
 </resources>

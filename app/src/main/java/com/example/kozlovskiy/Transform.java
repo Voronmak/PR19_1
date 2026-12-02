@@ -1,14 +1,20 @@
 package com.example.kozlovskiy;
 
-public class Transform {
+import android.content.SharedPreferences;
 
-    public static int parseIntOrDefault(String whatParse, int defaultValue) {
-        int parse;
+public class Transform {
+    public static int parseIntOrDefault(String value, int defaultValue) {
         try {
-            parse = Integer.parseInt(whatParse);
+            return Integer.parseInt(value);
         } catch (NumberFormatException exception) {
-            parse = defaultValue;
+            return defaultValue;
         }
-        return parse;
+    }
+
+    public static void SaveUser(SharedPreferences preferences, String login, String password) {
+        SharedPreferences.Editor editor = preferences.edit();
+        editor.putString(UserStaticInfo.LOGIN, login);
+        editor.putString(UserStaticInfo.PASSWORD, password);
+        editor.apply();
     }
 }

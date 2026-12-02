@@ -1,8 +1,16 @@
-<?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <color name="colorSmoke">#D5DCE8</color>
-    <color name="colorWhiteSmoke">#EEF2F8</color>
-    <color name="colorPrimary">#356B9A</color>
-    <color name="colorPrimaryDark">#244B70</color>
-    <color name="colorAccent">#42A5A5</color>
+    <color name="colorPrimary">#245B63</color>
+    <color name="colorPrimaryDark">#173E46</color>
+    <color name="colorBackground">#F3F6F8</color>
+    <color name="colorTealLight">#DCEFED</color>
+    <color name="colorAccent">#E3A65B</color>
+    <color name="pageBackground">#F3F7F6</color>
+    <color name="cardBackground">#FFFFFF</color>
+    <color name="textPrimary">#183238</color>
+    <color name="textSecondary">#647A7D</color>
+    <color name="colorSmoke">#DCE8E5</color>
+    <color name="colorWhiteSmoke">#F3F7F6</color>
+    <color name="online">#2E9D72</color>
+    <color name="offline">#9AA8AA</color>
+    <color name="departed">#D9904B</color>
 </resources>
